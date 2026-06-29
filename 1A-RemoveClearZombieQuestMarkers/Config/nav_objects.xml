@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configs>
+
+	<!-- clear_sleeper is the red enemy-dot nav object attached to quest-bound sleepers. -->
+	<set xpath="/nav_object_classes/nav_object_class[@name='clear_sleeper']/map_settings/property[@name='color']/@value">255,0,0,0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='clear_sleeper']/map_settings/property[@name='has_pulse']/@value">false</set>
+	<append xpath="/nav_object_classes/nav_object_class[@name='clear_sleeper']/map_settings">
+		<property name="min_distance" value="1"/>
+		<property name="max_distance" value="0"/>
+	</append>
+
+	<set xpath="/nav_object_classes/nav_object_class[@name='clear_sleeper']/compass_settings/property[@name='color']/@value">255,0,0,0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='clear_sleeper']/compass_settings/property[@name='has_pulse']/@value">false</set>
+	<append xpath="/nav_object_classes/nav_object_class[@name='clear_sleeper']/compass_settings">
+		<property name="min_distance" value="1"/>
+		<property name="max_distance" value="0"/>
+	</append>
+
+	<!-- sleeper_volume is the clear-objective helper marker used by ClearSleepers quests. -->
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/map_settings/property[@name='min_distance']/@value">1</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/map_settings/property[@name='max_distance']/@value">0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/map_settings/property[@name='color']/@value">255,180,0,0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/map_settings/property[@name='has_pulse']/@value">false</set>
+
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/compass_settings/property[@name='min_distance']/@value">1</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/compass_settings/property[@name='max_distance']/@value">0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/compass_settings/property[@name='color']/@value">255,180,0,0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/compass_settings/property[@name='has_pulse']/@value">false</set>
+
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/onscreen_settings/property[@name='min_distance']/@value">1</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/onscreen_settings/property[@name='max_distance']/@value">0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/onscreen_settings/property[@name='color']/@value">255,180,0,0</set>
+	<set xpath="/nav_object_classes/nav_object_class[@name='sleeper_volume']/onscreen_settings/property[@name='has_pulse']/@value">false</set>
+
+</configs>
+
