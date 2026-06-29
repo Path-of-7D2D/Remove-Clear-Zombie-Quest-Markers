@@ -43,3 +43,9 @@ This mod patches `nav_objects.xml` and changes only the `clear_sleeper` and `sle
 
 It may conflict with another mod that rewrites those same nav-object classes.
 
+## Nexus Media
+
+Nexus-ready artwork is included under `media/nexus/`:
+
+- `remove-clear-zombie-quest-markers-header-1400x400.jpg`
+- `remove-clear-zombie-quest-markers-thumbnail-1920x1080.jpg`
